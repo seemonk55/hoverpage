@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: white;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  width: 100vw;
+  height: 100vh;
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  transition: background-color 0.4s ease;
+  text-align: center;
+  padding: 20px;
+}
+
+.section p {
+  opacity: 0;
+  font-size: 1.5rem;
+  transition: opacity 0.3s ease;
+}
+
+.section:hover p {
+  opacity: 1;
+}
+
+.pink:hover {
+  background-color: rgb(245, 176, 187);
+  cursor: crosshair;
+}
+
+.lavender:hover {
+  background-color: rgb(226, 166, 242);
+  cursor: pointer;
+}
+
+.yellow:hover {
+  background-color: rgb(246, 246, 48);
+  cursor: grab;
+}
+
+.sage:hover {
+  background-color: #bff881; 
+  cursor: nwse-resize;
+}
